@@ -1,0 +1,91 @@
+.cesta {
+  max-width: 60rem;
+  margin: 0 auto;
+  padding: var(--space-5);
+}
+
+.cesta__marca {
+  margin: 0 0 var(--space-4);
+  color: var(--color-brand);
+  font-size: var(--font-size-heading-2);
+  font-weight: 600;
+  line-height: var(--line-height-heading);
+}
+
+.cesta__titulo {
+  margin: 0 0 var(--space-4);
+  font-size: var(--font-size-heading-1);
+  line-height: var(--line-height-heading);
+}
+
+.cesta__obras {
+  display: grid;
+  gap: var(--space-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cesta__obra {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  padding: var(--space-3);
+  border-radius: var(--radius-card);
+  background: var(--color-background-card);
+}
+
+.cesta__imagen {
+  flex: none;
+  width: 7.5rem;
+  height: 7.5rem;
+  border-radius: var(--radius-control);
+  background: #ede3cc;
+}
+
+.cesta__datos {
+  flex: 1;
+}
+
+.cesta__obra-titulo {
+  margin: 0 0 var(--space-2);
+  font-size: var(--font-size-heading-2);
+  line-height: var(--line-height-heading);
+}
+
+.cesta__autoria,
+.cesta__precio {
+  margin: 0;
+}
+
+.cesta__autoria {
+  color: var(--color-text-secondary);
+}
+
+.cesta__anuncio:empty {
+  margin: 0;
+}
+
+.cesta__total {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  margin-top: var(--space-4);
+}
+
+.cesta__total-texto {
+  margin: 0;
+  font-size: var(--font-size-heading-2);
+  font-weight: 600;
+}
+
+@media (max-width: 40rem) {
+  .cesta {
+    padding: var(--space-3);
+  }
+
+  .cesta__obra {
+    flex-wrap: wrap;
+  }
+}
