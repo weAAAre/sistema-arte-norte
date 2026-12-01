@@ -1,16 +1,43 @@
-# React + Vite
+# Sistema de diseño de Arte Norte
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Librería de componentes accesibles de Arte Norte, la tienda de arte del módulo 6
+del intensivo de Diseño accesible de weAAAre. Es la librería que se construye en
+el módulo 8, con React, Vite y Storybook.
 
-Currently, two official plugins are available:
+- **Storybook publicado:** https://arte-norte-storybook.vercel.app
+- **Diseño en Figma:** https://www.figma.com/design/cG4LQeErHQzHR46VSAhTt2
+  (duplícalo en tu cuenta para trabajar con tu copia)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Puntos de partida por lección
 
-## React Compiler
+Si te pierdes en una lección, empieza la siguiente desde aquí. Cada rama es el
+proyecto tal como queda al terminar esa lección:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+| Rama | Cómo queda el proyecto |
+|---|---|
+| `paso-8.2` | Proyecto de Vite con AGENTS.md, CLAUDE.md, el glosario y los permisos |
+| `paso-8.3` | Tokens en `src/tokens/tokens.css` y la tabla de contraste en `docs/tokens.md` |
+| `paso-8.4` | Storybook con su MCP y el componente Button |
+| `paso-8.5` | La especificación del diálogo con su plan |
+| `paso-8.6` | El diálogo de confirmación, sus pruebas y el primer ADR |
+| `paso-8.7` | La página «Tu cesta», lista para publicar en Vercel |
 
-## Expanding the Oxlint configuration
+Para descargar una rama: elígela en el selector de ramas de GitHub, pulsa
+«Code» y «Download ZIP». Después, en la carpeta descargada:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+```bash
+npm install
+npm run storybook
+```
+
+## Comandos
+
+- `npm run storybook`: abre Storybook en http://localhost:6006
+- `npx storybook tools test run`: pasa las pruebas, incluidas las de accesibilidad
+- `npm run build-storybook`: genera la versión publicable en `storybook-static`
+
+Para conectar Claude Code a Storybook (con Storybook arrancado):
+
+```bash
+claude mcp add --transport http storybook http://localhost:6006/mcp
+```
