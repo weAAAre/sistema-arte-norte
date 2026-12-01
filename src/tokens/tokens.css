@@ -1,0 +1,65 @@
+:root {
+  /* Paleta: colores de la marca. Los componentes nunca los usan directamente. */
+  --blanco: #FFFFFF;
+  --crema-100: #F6F0E2;
+  --gris-400: #8C8C8C;
+  --gris-500: #6B6B6B;
+  --gris-600: #595959;
+  --tinta-900: #161616;
+  --teja-500: #C8553D;
+  --teja-700: #A63D2A;
+  --rojo-700: #B42318;
+  --rojo-100: #FDECEA;
+  --verde-700: #1E6B3A;
+  --verde-100: #E6F2EA;
+
+  /* Roles: para qué sirve cada color. Siempre apuntan a la paleta. */
+  --color-background-page: var(--blanco); /* Fondo de todas las páginas */
+  --color-background-card: var(--crema-100); /* Fondo de tarjetas y diálogos */
+  --color-text-primary: var(--tinta-900); /* Texto principal y títulos */
+  --color-text-secondary: var(--gris-600); /* Autoría, técnica, fechas */
+  --color-text-tertiary: var(--gris-500); /* Notas pequeñas: referencia del lote, pies de foto */
+  --color-action: var(--tinta-900); /* Botones principales, enlaces, opción elegida */
+  --color-on-action: var(--blanco); /* Texto e iconos sobre color-action */
+  --color-brand: var(--teja-700); /* Detalles de marca y titulares grandes */
+  --color-focus: var(--teja-700); /* Contorno de foco */
+  --color-border: var(--gris-600); /* Borde de campos y botones secundarios */
+  --color-error: var(--rojo-700); /* Texto e icono de error */
+  --color-background-error: var(--rojo-100); /* Fondo del mensaje de error */
+  --color-success: var(--verde-700); /* Texto e icono de éxito */
+  --color-background-success: var(--verde-100); /* Fondo del mensaje de éxito */
+
+  /* Tipografía */
+  --font-family-base: "Inter", system-ui, sans-serif;
+  --font-size-small: 0.875rem;
+  --font-size-body: 1rem;
+  --font-size-heading-2: 1.5rem;
+  --font-size-heading-1: 2.25rem;
+  --line-height-body: 1.5;
+  --line-height-heading: 1.2;
+
+  /* Espaciado */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 1rem;
+  --space-4: 1.5rem;
+  --space-5: 2rem;
+
+  /* Foco */
+  --focus-width: 3px;
+  --focus-offset: 2px;
+
+  /* Tamaños */
+  --target-min: 44px;
+  --radius-control: 6px;
+  --radius-card: 12px;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-body);
+  line-height: var(--line-height-body);
+  color: var(--color-text-primary);
+  background: var(--color-background-page);
+}
