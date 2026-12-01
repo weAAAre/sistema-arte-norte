@@ -24,6 +24,8 @@ La usan la web de la tienda y otros proyectos del equipo.
 - Contraste: 4,5:1 en texto normal, 3:1 en texto grande y en bordes de controles.
 - Áreas de pulsación de al menos 44 × 44 px.
 - Cada componente con estado lo anuncia al lector de pantalla.
+- Lo que gestiona el navegador (Escape en un `<dialog>`) no se puede simular en
+  las pruebas: dilo y déjalo en la lista de comprobaciones con teclado.
 
 ## Qué no se toca
 
